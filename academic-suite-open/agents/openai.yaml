@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研助手开源版"
+  short_description: "从研究假设追到实验证据，核对论文结论、图表与完整初稿"
+  default_prompt: "使用 $academic-suite-open 审查这篇论文，说明证据范围、主要风险与可核验的修订建议。"
